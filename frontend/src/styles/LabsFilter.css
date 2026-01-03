@@ -1,0 +1,33 @@
+.labs-filter {
+  margin-bottom: 20px;
+}
+
+.labs-filter select {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px 15px;
+  background: #fff;
+  border: 2px solid #F16D34;
+  color: #161E54;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.labs-filter select:hover {
+  border-color: #FF986A;
+  background: #BBE0EF;
+}
+
+.labs-filter select:focus {
+  outline: none;
+  border-color: #FF986A;
+  box-shadow: 0 0 10px rgba(241, 109, 52, 0.3);
+}
+
+.labs-filter select option {
+  background: #fff;
+  color: #161E54;
+}

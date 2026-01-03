@@ -1,0 +1,114 @@
+.scatter-plot-container {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(245, 249, 252, 0.95) 100%);
+    border-radius: 16px;
+    padding: 30px;
+    margin: 15px 0;
+    border: 2px solid rgba(187, 224, 239, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.scatter-plot-container h3 {
+    color: #161E54;
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(187, 224, 239, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.scatter-tooltip {
+    background: linear-gradient(135deg, #161E54 0%, #1a2560 100%);
+    border: 2px solid #FF986A;
+    border-radius: 8px;
+    padding: 12px 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    font-size: 13px;
+}
+
+.scatter-tooltip .tooltip-host {
+    color: #FFB88C;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255, 152, 106, 0.3);
+    padding-bottom: 6px;
+}
+
+.scatter-tooltip .tooltip-metric {
+    color: #BBE0EF;
+    margin: 3px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.scatter-tooltip .metric-value {
+    color: #F16D34;
+    font-weight: 600;
+}
+
+.scatter-legend {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+    padding: 12px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    flex-wrap: wrap;
+}
+
+.scatter-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.scatter-legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.scatter-info {
+    background: #f5f5f5;
+    border-left: 4px solid #FF986A;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.scatter-info strong {
+    color: #F16D34;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .scatter-plot-container {
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    .scatter-legend {
+        gap: 15px;
+    }
+
+    .scatter-tooltip {
+        font-size: 11px;
+    }
+
+    .scatter-info {
+        font-size: 11px;
+    }
+}

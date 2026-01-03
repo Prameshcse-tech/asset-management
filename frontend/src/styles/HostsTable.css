@@ -1,0 +1,262 @@
+.hosts-table-container {
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  background: #fff;
+  border: 2px solid #BBE0EF;
+  color: #161E54;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #F16D34;
+  box-shadow: 0 0 10px rgba(241, 109, 52, 0.2);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.hosts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.hosts-table thead {
+  background: linear-gradient(135deg, #161E54 0%, #1a2555 100%);
+  border-bottom: 2px solid #F16D34;
+}
+
+.hosts-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 700;
+  color: #BBE0EF;
+  cursor: pointer;
+  user-select: none;
+  border-right: 1px solid #F16D34;
+}
+
+.hosts-table th:hover {
+  background: #1f2965;
+}
+
+.hosts-table td {
+  padding: 12px;
+  border-right: 1px solid #BBE0EF;
+  border-bottom: 1px solid #BBE0EF;
+  color: #161E54;
+}
+
+.host-row {
+  transition: background 0.2s ease;
+}
+
+.host-row:hover {
+  background: #bbe0ef;
+}
+
+.host-row.status-online {
+  border-left: 4px solid #22c55e;
+}
+
+.host-row.status-offline {
+  border-left: 4px solid #F16D34;
+}
+
+.hostname {
+  font-weight: 600;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.online {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.offline {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.metric-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-value {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.metric-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.metric-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  border-radius: 3px;
+}
+
+.health-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.health-badge.good {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.health-badge.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.health-badge.critical {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.table-info {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table-pagination {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pagination-info {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  padding: 8px 12px;
+  background: #BBE0EF;
+  border: 2px solid #F16D34;
+  color: #161E54;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: #F16D34;
+  border-color: #FF986A;
+  color: #fff;
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.page-num {
+  padding: 6px 10px;
+  background: #BBE0EF;
+  border: 1px solid #F16D34;
+  color: #161E54;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  min-width: 36px;
+  text-align: center;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.page-num:hover {
+  background: #FF986A;
+  border-color: #F16D34;
+  color: #fff;
+}
+
+.page-num.active {
+  background: #F16D34;
+  border-color: #161E54;
+  color: #fff;
+  font-weight: 700;
+}
+
+.page-dots {
+  color: #64748b;
+  padding: 0 4px;
+}
+
+@media (max-width: 768px) {
+  .hosts-table {
+    font-size: 0.8rem;
+  }
+
+  .hosts-table th,
+  .hosts-table td {
+    padding: 8px;
+  }
+
+  .pagination-controls {
+    gap: 4px;
+  }
+
+  .page-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .page-num {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+  }
+}

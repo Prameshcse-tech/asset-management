@@ -1,0 +1,69 @@
+.os-distribution {
+  width: 100%;
+}
+
+.os-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.os-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.os-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.os-name {
+  font-weight: 700;
+  color: #161E54;
+  font-size: 0.95rem;
+}
+
+.os-count {
+  font-size: 0.85rem;
+  color: #F16D34;
+  font-weight: 600;
+}
+
+.os-bar {
+  width: 100%;
+  height: 20px;
+  background: #BBE0EF;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #F16D34;
+}
+
+.os-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #F16D34, #FF986A);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+}
+
+.os-percentage {
+  font-size: 0.85rem;
+  color: #161E54;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .os-list {
+    gap: 12px;
+  }
+
+  .os-bar {
+    height: 18px;
+  }
+}

@@ -1,0 +1,153 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #bbe0ef 100%);
+  color: #161E54;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #F16D34 0%, #FF986A 100%);
+  padding: 30px;
+  border-bottom: 3px solid #161E54;
+  box-shadow: 0 4px 20px rgba(241, 109, 52, 0.3);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #fff;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.nav-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(22, 30, 84, 0.95);
+  padding: 15px 30px;
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid #F16D34;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(241, 109, 52, 0.15);
+}
+
+.nav-left {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid #3b82f6;
+  color: #3b82f6;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(59, 130, 246, 0.1);
+  transform: translateY(-2px);
+}
+
+.nav-btn.active {
+  background: #3b82f6;
+  color: white;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+.org-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.org-selector label {
+  font-weight: 600;
+  color: #fff;
+}
+
+.org-selector select {
+  padding: 8px 12px;
+  background: #fff;
+  border: 2px solid #F16D34;
+  color: #161E54;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.org-selector select:focus {
+  outline: none;
+  border-color: #FF986A;
+  box-shadow: 0 0 10px rgba(241, 109, 52, 0.3);
+}
+
+.content {
+  padding: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 40px;
+  background: rgba(50, 60, 80, 0.5);
+  border-radius: 8px;
+  margin: 20px;
+  font-size: 1.1rem;
+}
+
+.error {
+  color: #fca5a5;
+  background: rgba(127, 29, 29, 0.3);
+  border: 1px solid rgba(252, 165, 165, 0.3);
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-main {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-left {
+    width: 100%;
+  }
+
+  .nav-btn {
+    flex: 1;
+    text-align: center;
+  }
+
+  .org-selector {
+    width: 100%;
+  }
+
+  .content {
+    padding: 15px;
+  }
+}

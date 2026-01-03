@@ -1,0 +1,109 @@
+.alarms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.alarms-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.alarms-list::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 3px;
+}
+
+.alarms-list::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.5);
+  border-radius: 3px;
+}
+
+.alarms-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.7);
+}
+
+.alarm-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(15, 23, 42, 0.6);
+  border-left: 4px solid;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.alarm-item:hover {
+  background: rgba(15, 23, 42, 0.9);
+  transform: translateX(5px);
+}
+
+.alarm-item.severity-critical {
+  border-color: #dc2626;
+}
+
+.alarm-item.severity-major {
+  border-color: #ea580c;
+}
+
+.alarm-item.severity-minor {
+  border-color: #ca8a04;
+}
+
+.alarm-icon {
+  font-size: 1.5rem;
+  min-width: 30px;
+  text-align: center;
+}
+
+.alarm-content {
+  flex: 1;
+}
+
+.alarm-title {
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.alarm-system {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+}
+
+.alarm-message {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.alarm-time {
+  font-size: 0.75rem;
+  color: #64748b;
+  min-width: 100px;
+  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.no-alarms {
+  text-align: center;
+  padding: 40px 20px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .alarm-item {
+    flex-direction: column;
+  }
+
+  .alarm-time {
+    width: 100%;
+    text-align: left;
+    justify-content: flex-start;
+  }
+}

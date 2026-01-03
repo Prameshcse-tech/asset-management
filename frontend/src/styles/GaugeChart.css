@@ -1,0 +1,86 @@
+/* Gauge Chart Styles */
+.gauge-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(245, 249, 252, 0.95) 100%);
+    border: 2px solid rgba(187, 224, 239, 0.4);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.gauge-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-color: rgba(187, 224, 239, 0.6);
+}
+
+.gauge-card h4 {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.gauge-svg {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 15px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.gauge-text {
+    font-size: 28px;
+    font-weight: 800;
+    fill: #161E54;
+}
+
+.gauge-ranges {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(187, 224, 239, 0.3);
+}
+
+.gauge-ranges .range {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.gauge-ranges .range.good {
+    background-color: rgba(8, 203, 0, 0.1);
+    color: #08CB00;
+}
+
+.gauge-ranges .range.warning {
+    background-color: rgba(255, 152, 106, 0.1);
+    color: #FF986A;
+}
+
+.gauge-ranges .range.critical {
+    background-color: rgba(217, 73, 63, 0.1);
+    color: #d9493f;
+}
+
+@media (max-width: 768px) {
+    .gauge-card {
+        padding: 20px;
+    }
+
+    .gauge-svg {
+        width: 120px;
+        height: 120px;
+    }
+
+    .gauge-text {
+        font-size: 24px;
+    }
+}

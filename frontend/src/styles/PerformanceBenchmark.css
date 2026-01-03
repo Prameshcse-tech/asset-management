@@ -1,0 +1,131 @@
+.benchmark-container {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 254, 0.98) 100%);
+    border-radius: 14px;
+    padding: 32px;
+    margin: 20px 0;
+    border: 1px solid rgba(187, 224, 239, 0.5);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+}
+
+.benchmark-container h3 {
+    color: #161E54;
+    margin: 0 0 28px 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #FF986A;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benchmark-chart {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.benchmark-details {
+    margin-top: 24px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.detail-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(250, 252, 255, 0.99) 100%);
+    border: 2px solid rgba(187, 224, 239, 0.4);
+    border-radius: 12px;
+    padding: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.detail-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    border-color: #FF986A;
+    transform: translateY(-3px);
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid rgba(187, 224, 239, 0.3);
+}
+
+.detail-header h4 {
+    margin: 0;
+    font-size: 14px;
+    color: #161E54;
+    font-weight: 600;
+    word-break: break-word;
+    flex: 1;
+}
+
+.health-badge {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.detail-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.detail-metrics .metric {
+    background: linear-gradient(135deg, rgba(255, 152, 106, 0.08), rgba(241, 109, 52, 0.05));
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 3px solid #FF986A;
+}
+
+.detail-metrics .metric-label {
+    display: block;
+    font-size: 11px;
+    color: #F16D34;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.detail-metrics .metric-value {
+    display: block;
+    font-size: 14px;
+    color: #161E54;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .benchmark-container {
+        padding: 20px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .health-badge {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+}
